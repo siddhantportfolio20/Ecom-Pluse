@@ -1,0 +1,11 @@
+Dataset,Validation Rule,Affected Records,Severity,Recommended Action
+orders,Invalid timestamp sequences,1382,Warning,Investigate timestamp inconsistencies
+orders,Delivered orders with unknown delivery date,8,Warning,Preserve missing dates and investigate
+products,Missing product measurements,2,Warning,Preserve missing measurements
+products,Zero product weight,4,Warning,Investigate zero-weight products
+order_items,Negative prices,0,Critical,Investigate invalid prices
+order_items,Negative freight values,0,Critical,Investigate invalid freight values
+order_payments,Zero payment values,9,Warning,Investigate zero-value payment records
+order_payments,Zero payment installments,2,Warning,Investigate credit card installment records
+order_payments,Negative payment values,0,Critical,Investigate negative payment values
+order_reviews,Invalid review scores,0,Critical,Review scores must be between 1 and 5

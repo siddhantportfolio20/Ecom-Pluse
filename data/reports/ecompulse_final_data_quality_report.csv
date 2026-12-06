@@ -1,0 +1,51 @@
+Dataset,Validation Rule,Affected Records,Severity,Recommended Action,Status
+orders,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+orders,Missing values,4908,Warning,Investigate missing values,Needs Investigation
+customers,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+customers,Missing values,0,Warning,Investigate missing values,Passed
+products,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+products,Missing values,2448,Warning,Investigate missing values,Needs Investigation
+sellers,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+sellers,Missing values,0,Warning,Investigate missing values,Passed
+order_items,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+order_items,Missing values,0,Warning,Investigate missing values,Passed
+order_payments,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+order_payments,Missing values,0,Warning,Investigate missing values,Passed
+order_reviews,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+order_reviews,Missing values,145903,Warning,Investigate missing values,Needs Investigation
+geolocation,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+geolocation,Missing values,0,Warning,Investigate missing values,Passed
+category_translation,Duplicate rows,0,Warning,Investigate duplicate records,Passed
+category_translation,Missing values,0,Warning,Investigate missing values,Passed
+orders,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+orders,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+customers,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+customers,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+products,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+products,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+sellers,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+sellers,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+order_items,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+order_items,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+order_payments,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+order_payments,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+order_reviews,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+order_reviews,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+category_translation,Duplicate primary keys,0,Critical,Investigate duplicate primary keys,Passed
+category_translation,Missing primary keys,0,Critical,Investigate missing primary keys,Passed
+orders,Invalid foreign key: customer_id,0,Critical,Investigate invalid references,Passed
+order_items,Invalid foreign key: order_id,0,Critical,Investigate invalid references,Passed
+order_items,Invalid foreign key: product_id,0,Critical,Investigate invalid references,Passed
+order_items,Invalid foreign key: seller_id,0,Critical,Investigate invalid references,Passed
+order_payments,Invalid foreign key: order_id,0,Critical,Investigate invalid references,Passed
+order_reviews,Invalid foreign key: order_id,0,Critical,Investigate invalid references,Passed
+orders,Invalid timestamp sequences,1382,Warning,Investigate timestamp inconsistencies,Needs Investigation
+orders,Delivered orders with unknown delivery date,8,Warning,Preserve missing dates and investigate,Needs Investigation
+products,Missing product measurements,2,Warning,Preserve missing measurements,Needs Investigation
+products,Zero product weight,4,Warning,Investigate zero-weight products,Needs Investigation
+order_items,Negative prices,0,Critical,Investigate invalid prices,Passed
+order_items,Negative freight values,0,Critical,Investigate invalid freight values,Passed
+order_payments,Zero payment values,9,Warning,Investigate zero-value payment records,Needs Investigation
+order_payments,Zero payment installments,2,Warning,Investigate credit card installment records,Needs Investigation
+order_payments,Negative payment values,0,Critical,Investigate negative payment values,Passed
+order_reviews,Invalid review scores,0,Critical,Review scores must be between 1 and 5,Passed
